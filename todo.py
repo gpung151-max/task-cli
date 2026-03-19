@@ -4,3 +4,4 @@ def add(t):
   tasks.append(t)
 def ls():
   print(tasks)
+def save():

@@ -8,3 +8,4 @@ def save():
   pass
 # refactor lists
 # colorize output
+if __name__ == '__main__':

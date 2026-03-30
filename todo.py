@@ -9,3 +9,4 @@ def save():
 # refactor lists
 # colorize output
 if __name__ == '__main__':
+  print('CLI')

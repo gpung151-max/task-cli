@@ -10,3 +10,4 @@ def save():
 # colorize output
 if __name__ == '__main__':
   print('CLI')
+  # added args
